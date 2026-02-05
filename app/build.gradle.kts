@@ -1,8 +1,8 @@
 plugins {
     alias(libs.plugins.homeassistant.android.application)
     alias(libs.plugins.homeassistant.android.flavor)
-    alias(libs.plugins.firebase.appdistribution)
-    alias(libs.plugins.google.services)
+    //alias(libs.plugins.firebase.appdistribution)
+    //alias(libs.plugins.google.services)
     alias(libs.plugins.homeassistant.android.dependencies)
     alias(libs.plugins.kotlin.parcelize)
     alias(libs.plugins.aboutlibraries)
@@ -29,11 +29,11 @@ android {
     }
 }
 
-firebaseAppDistributionDefault {
-    serviceCredentialsFile = "firebaseAppDistributionServiceCredentialsFile.json"
-    releaseNotesFile = "./app/build/outputs/changelogBeta"
-    groups = "continuous-deployment"
-}
+//firebaseAppDistributionDefault {
+//    serviceCredentialsFile = "firebaseAppDistributionServiceCredentialsFile.json"
+//    releaseNotesFile = "./app/build/outputs/changelogBeta"
+//    groups = "continuous-deployment"
+//}
 
 dependencies {
     // Most of the dependencies are coming from the convention plugin to avoid duplication with `:automotive` module.
@@ -41,6 +41,6 @@ dependencies {
 }
 
 // Disable to fix memory leak and be compatible with the configuration cache.
-googleServices {
-    disableVersionCheck = true
-}
+//googleServices {
+//    disableVersionCheck = true
+//}
